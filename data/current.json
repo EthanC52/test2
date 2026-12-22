@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "started_at": "2026-12-22T11:21:26Z",
-  "generated_at": "2026-12-22T11:21:44Z",
+  "started_at": "2026-12-22T18:12:33Z",
+  "generated_at": "2026-12-22T18:12:53Z",
   "holder_aggregation": "sum_across_chains",
   "run_status": "partial",
   "source_errors": [
@@ -24,7 +24,7 @@
       "symbol": "EURCV",
       "currency": "EUR",
       "status": "partial",
-      "supply": "26617862.69",
+      "supply": "26597939.28",
       "holders": 35,
       "largest_holder_chain": {
         "id": "solana",
@@ -45,11 +45,11 @@
       "chains": {
         "solana": {
           "label": "Solana",
-          "supply": "1587262.69",
+          "supply": "1567339.28",
           "holders": 30,
           "source": "Solscan API Playground (Free tier)",
           "reference": "DghpMkatCiUsofbTmid3M3kAbDTPqDwKiYHnudXeGG52",
-          "observed_at": "2026-12-22T11:21:34Z",
+          "observed_at": "2026-12-22T18:12:43Z",
           "status": "fresh",
           "details": {
             "method": "playground/token/meta",
@@ -62,11 +62,11 @@
           "holders": 1,
           "source": "XRPL public JSON-RPC (XRPLCluster)",
           "reference": "rUNaS5sqRuxZz6V7rBGhoSaZiVYA3ut4UL:EURCV",
-          "observed_at": "2026-12-22T11:21:35Z",
+          "observed_at": "2026-12-22T18:12:43Z",
           "status": "fresh",
           "details": {
             "method": "account_lines",
-            "ledger": "5F1623FBC6564722F56CD8A70ED348FC3B8A13251C08CE4CD14DC2C0CAE04182",
+            "ledger": "D47906F727D1414DB9C04B82E59003356FCD97413D25AAF81EE96D6485A2DFC9",
             "pages": 1,
             "holder_rule": "issuer-side balance < 0"
           }
@@ -77,7 +77,7 @@
           "holders": 4,
           "source": "Stellar Horizon (SDF mainnet)",
           "reference": "EURCV:GCEYGIVOLAVBF2TG2RUSGTUJCIN75KEX3NGLMY4VPL4GFE5L355AXW3G",
-          "observed_at": "2026-12-22T11:21:35Z",
+          "observed_at": "2026-12-22T18:12:44Z",
           "status": "fresh",
           "details": {
             "asset_method": "GET /assets",
@@ -122,7 +122,7 @@
           "holders": 13,
           "source": "Solscan API Playground (Free tier)",
           "reference": "8smindLdDuySY6i2bStQX9o8DVhALCXCMbNxD98unx35",
-          "observed_at": "2026-12-22T11:21:44Z",
+          "observed_at": "2026-12-22T18:12:53Z",
           "status": "fresh",
           "details": {
             "method": "playground/token/meta",
